@@ -1,0 +1,39 @@
+# Dashboard theme. Source colours match SOURCE_COLORS in src/config.py (firewall, auth, web).
+[theme]
+font = "'Segoe UI', system-ui, -apple-system, sans-serif"
+codeFont = "'Cascadia Code', Consolas, monospace"
+baseFontSize = 15
+baseRadius = "8px"
+headingFontSizes = ["28px", "20px", "17px", "16px", "14px", "12px"]
+headingFontWeights = [650, 600, 600, 600, 500, 500]
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 600
+paddingTop = "1rem"
+paddingBottom = "3rem"
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+
+[theme.light]
+primaryColor = "#1d5fb8"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f5f9"
+textColor = "#0f172a"
+borderColor = "#d5dde7"
+linkColor = "#1d5fb8"
+codeTextColor = "#334155"
+
+[theme.light.sidebar]
+backgroundColor = "#f6f8fb"
+secondaryBackgroundColor = "#e7edf4"
+
+[theme.dark]
+primaryColor = "#3b82f6"
+backgroundColor = "#0f172a"
+secondaryBackgroundColor = "#1e293b"
+textColor = "#f1f5f9"
+borderColor = "#334155"
+linkColor = "#7db4f5"
+codeTextColor = "#cbd5e1"
+
+[theme.dark.sidebar]
+backgroundColor = "#0a1020"
+secondaryBackgroundColor = "#1e293b"

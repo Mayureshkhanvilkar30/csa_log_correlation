@@ -1,0 +1,4 @@
+source,raw_lines,malformed,duplicates_removed,missing_ip,missing_user,missing_bytes,clean_rows,timestamp_formats,missing_geo,schema_drift_records,username_variants_fixed
+firewall,4481,10,98,0,,131.0,4373,"2 (ISO local, syslog without year) - IST, no zone",,,
+auth,1007,3,22,44,0.0,,982,"3 (epoch, ISO Z, ISO +05:30)",64.0,106.0,254.0
+web,14428,36,302,680,10022.0,426.0,14090,2 servers (+0000 and -0500); web02 clock skew unknown,,,

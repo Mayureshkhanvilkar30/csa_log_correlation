@@ -1,0 +1,12 @@
+incident_id,scenario,attacker_ip,target_user,start_utc,end_utc,stages
+INC-02,B: port scan -> web exploitation,178.90.146.43,,2026-11-02 07:40:00,2026-11-02 07:59:40,recon; exploitation
+INC-01,A: brute force -> login -> web exploit -> exfil,205.98.26.140,manish.joshi,2026-11-02 14:10:00,2026-11-02 14:42:31,recon; credential access; initial access; exploitation; exfiltration
+INC-03,C: credential stuffing -> account misuse,24.52.190.50,john.patel,2026-11-02 18:30:00,2026-11-02 18:58:40,credential access; initial access; collection
+INC-04,E: low-and-slow brute force (no success),112.69.102.185,li.joshi,2026-11-02 21:00:00,2026-11-03 03:21:21,credential access
+INC-05,A: brute force -> login -> web exploit -> exfil,42.235.44.112,meera.desai,2026-11-03 02:15:00,2026-11-03 02:45:19,recon; credential access; initial access; exploitation; exfiltration
+INC-07,B: port scan -> web exploitation,75.243.195.92,,2026-11-03 11:20:00,2026-11-03 11:39:16,recon; exploitation
+INC-06,D: account takeover (foreign login at night) -> bulk export,47.118.53.223,pooja.shah,2026-11-03 21:05:00,2026-11-03 21:32:45,initial access; collection; exfiltration
+INC-11,E: low-and-slow brute force (no success),56.7.226.109,isha.joshi,2026-11-04 03:00:00,2026-11-04 08:49:33,credential access
+INC-08,A: brute force -> login -> web exploit -> exfil,191.234.114.87,maria.gupta,2026-11-04 06:45:00,2026-11-04 07:16:01,recon; credential access; initial access; exploitation; exfiltration
+INC-09,C: credential stuffing -> account misuse,51.58.82.1,pooja.khan,2026-11-04 16:00:00,2026-11-04 16:32:03,credential access; initial access; collection
+INC-10,D: account takeover (foreign login at night) -> bulk export,130.132.79.106,elena.sharma,2026-11-04 20:30:00,2026-11-04 20:59:11,initial access; collection; exfiltration

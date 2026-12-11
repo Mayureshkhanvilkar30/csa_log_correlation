@@ -1,0 +1,12 @@
+incident_id,scenario,detected,windows_alerted,windows_total,minutes_to_detect,rules_fired
+INC-02,B: port scan -> web exploitation,True,2,2,5.0,R6_port_scan; R8_web_attack; R9_dir_bruteforce
+INC-01,A: brute force -> login -> web exploit -> exfil,True,3,3,5.0,R1_brute_force; R2_fail_then_success; R4_slow_brute_force; R5_suspicious_login; R7_exfiltration; R8_web_attack
+INC-03,C: credential stuffing -> account misuse,True,2,2,15.0,R1_brute_force; R2_fail_then_success; R3_cred_stuffing; R4_slow_brute_force; R5_suspicious_login
+INC-04,E: low-and-slow brute force (no success),True,20,20,15.0,R4_slow_brute_force
+INC-05,A: brute force -> login -> web exploit -> exfil,True,3,3,15.0,R1_brute_force; R2_fail_then_success; R4_slow_brute_force; R5_suspicious_login; R7_exfiltration; R8_web_attack
+INC-07,B: port scan -> web exploitation,True,2,2,10.0,R6_port_scan; R8_web_attack; R9_dir_bruteforce
+INC-06,D: account takeover (foreign login at night) -> bulk export,True,3,3,10.0,R5_suspicious_login; R7_exfiltration
+INC-11,E: low-and-slow brute force (no success),True,20,21,30.0,R4_slow_brute_force
+INC-08,A: brute force -> login -> web exploit -> exfil,True,3,3,15.0,R1_brute_force; R2_fail_then_success; R4_slow_brute_force; R7_exfiltration; R8_web_attack
+INC-09,C: credential stuffing -> account misuse,True,3,3,15.0,R1_brute_force; R2_fail_then_success; R3_cred_stuffing; R4_slow_brute_force; R5_suspicious_login
+INC-10,D: account takeover (foreign login at night) -> bulk export,True,2,2,15.0,R5_suspicious_login; R7_exfiltration

@@ -1,0 +1,10 @@
+rule,source,weight,meaning,fired,on_malicious,on_benign
+R1_brute_force,auth,3,>=10 failed logins from one IP in 15 min,13,8,5
+R2_fail_then_success,auth,5,">=5 failures in 1 h then a success, from outside the office network",7,5,2
+R3_cred_stuffing,auth,4,>=5 different accounts tried by one IP,4,4,0
+R4_slow_brute_force,auth,3,>=15 failures in 6 h (low and slow),41,41,0
+R5_suspicious_login,auth,4,success from foreign country at night or from a new IP,6,6,0
+R6_port_scan,firewall,3,">=20 ports, mostly denied",2,2,0
+R7_exfiltration,firewall/web,4,>=5 MB outbound or >=20 MB downloaded,10,10,0
+R8_web_attack,web,4,>=2 SQLi/XSS/traversal payloads,6,5,1
+R9_dir_bruteforce,web,3,admin-path probing or many 404s with an attack tool,3,2,1

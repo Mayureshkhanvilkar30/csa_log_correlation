@@ -1,0 +1,22 @@
+det_incident,ip,users,first_alert,last_alert,alert_windows,max_rule_score,max_rf_proba,sources,stages,n_events,pct_direct_ip_links,rules_fired,true_incident,priority_score,priority
+DET-13,24.52.190.50,john.patel;omar.patel,2026-11-02 18:30:00+00:00,2026-11-02 19:00:00+00:00,2,19,0.99,3,Credential access; Initial access,169,98.2,R1_brute_force; R2_fail_then_success; R3_cred_stuffing; R4_slow_brute_force; R5_suspicious_login,INC-03,37.0,High
+DET-17,51.58.82.1,elena.rao;pooja.khan,2026-11-04 16:00:00+00:00,2026-11-04 16:45:00+00:00,3,19,0.996,3,Credential access; Initial access,210,97.6,R1_brute_force; R2_fail_then_success; R3_cred_stuffing; R4_slow_brute_force; R5_suspicious_login,INC-09,37.0,High
+DET-15,42.235.44.112,meera.desai,2026-11-03 02:15:00+00:00,2026-11-03 03:00:00+00:00,3,15,0.996,2,Reconnaissance; Credential access; Initial access; Exploitation; Exfiltration,184,97.8,R1_brute_force; R2_fail_then_success; R4_slow_brute_force; R5_suspicious_login; R7_exfiltration; R8_web_attack,INC-05,36.0,High
+DET-12,205.98.26.140,manish.joshi,2026-11-02 14:00:00+00:00,2026-11-02 14:45:00+00:00,3,15,0.989,2,Reconnaissance; Credential access; Initial access; Exploitation; Exfiltration,263,96.2,R1_brute_force; R2_fail_then_success; R4_slow_brute_force; R5_suspicious_login; R7_exfiltration; R8_web_attack,INC-01,35.9,High
+DET-11,191.234.114.87,maria.gupta,2026-11-04 06:45:00+00:00,2026-11-04 07:30:00+00:00,3,13,0.994,2,Reconnaissance; Credential access; Initial access; Exploitation; Exfiltration,198,98.5,R1_brute_force; R2_fail_then_success; R4_slow_brute_force; R7_exfiltration; R8_web_attack,INC-08,34.0,High
+DET-08,130.132.79.106,elena.sharma,2026-11-04 20:30:00+00:00,2026-11-04 21:00:00+00:00,2,10,0.931,3,Initial access; Exfiltration,59,100.0,R5_suspicious_login; R7_exfiltration,INC-10,27.7,High
+DET-16,47.118.53.223,pooja.shah,2026-11-03 21:00:00+00:00,2026-11-03 21:45:00+00:00,3,10,0.907,3,Initial access; Exfiltration,49,95.9,R5_suspicious_login; R7_exfiltration,INC-06,27.5,High
+DET-14,41.126.20.159,manish.singh,2026-11-03 09:00:00+00:00,2026-11-03 09:30:00+00:00,2,5,0.98,3,Credential access; Initial access,30,100.0,R2_fail_then_success,FALSE POSITIVE,22.9,High
+DET-20,75.243.195.92,,2026-11-03 11:15:00+00:00,2026-11-03 11:45:00+00:00,2,7,0.774,2,Reconnaissance; Exploitation,363,100.0,R6_port_scan; R8_web_attack; R9_dir_bruteforce,INC-07,20.9,Medium
+DET-10,178.90.146.43,,2026-11-02 07:30:00+00:00,2026-11-02 08:15:00+00:00,3,7,0.786,2,Reconnaissance; Exploitation,241,100.0,R6_port_scan; R8_web_attack; R9_dir_bruteforce,INC-02,20.9,Medium
+DET-21,91.29.25.150,kenji.rao,2026-11-02 05:45:00+00:00,2026-11-02 06:00:00+00:00,1,5,0.334,3,Credential access; Initial access,24,95.8,R2_fail_then_success,FALSE POSITIVE,19.7,Medium
+DET-06,10.20.7.73,priya.singh,2026-11-04 08:30:00+00:00,2026-11-04 08:45:00+00:00,1,3,0.202,3,Credential access; Initial access,33,100.0,R1_brute_force,FALSE POSITIVE,17.0,Medium
+DET-03,10.20.13.231,amit.das,2026-11-04 05:00:00+00:00,2026-11-04 05:15:00+00:00,1,3,0.11,3,Credential access; Initial access,43,100.0,R1_brute_force,FALSE POSITIVE,16.6,Medium
+DET-02,10.20.1.60,pooja.mehta,2026-11-02 03:45:00+00:00,2026-11-02 04:00:00+00:00,1,3,0.099,3,Credential access; Initial access,32,100.0,R1_brute_force,FALSE POSITIVE,16.5,Medium
+DET-04,10.20.3.224,john.patel,2026-11-04 05:30:00+00:00,2026-11-04 05:45:00+00:00,1,3,0.098,3,Credential access; Initial access,41,95.1,R1_brute_force,FALSE POSITIVE,16.5,Medium
+DET-05,10.20.5.118,isha.joshi,2026-11-04 06:45:00+00:00,2026-11-04 07:00:00+00:00,1,3,0.089,3,Credential access; Initial access,31,100.0,R1_brute_force,FALSE POSITIVE,16.4,Medium
+DET-18,56.7.226.109,,2026-11-04 03:15:00+00:00,2026-11-04 08:30:00+00:00,20,3,1.0,2,Credential access,72,98.6,R4_slow_brute_force,INC-11,16.0,Medium
+DET-07,112.69.102.185,,2026-11-02 21:00:00+00:00,2026-11-03 03:15:00+00:00,20,3,1.0,2,Credential access,78,96.2,R4_slow_brute_force,INC-04,16.0,Medium
+DET-01,10.20.0.152,omar.gupta,2026-11-04 07:30:00+00:00,2026-11-04 07:45:00+00:00,1,0,0.5,2,Credential access; Initial access,26,96.2,,FALSE POSITIVE,12.5,Medium
+DET-09,142.172.136.51,,2026-11-02 18:45:00+00:00,2026-11-02 19:00:00+00:00,1,0,0.545,1,Reconnaissance,6,100.0,,FALSE POSITIVE,7.7,Low
+DET-19,58.113.98.21,,2026-11-03 19:00:00+00:00,2026-11-03 19:15:00+00:00,1,0,0.545,1,Reconnaissance,6,100.0,,FALSE POSITIVE,7.7,Low

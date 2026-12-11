@@ -1,0 +1,9 @@
+{
+  "windows": 2653,
+  "malicious_windows": 64,
+  "incidents_injected": 11,
+  "incidents_detected": 11,
+  "detected_incident_groups": 21,
+  "false_positive_groups": 10,
+  "median_minutes_to_detect": 15.0
+}

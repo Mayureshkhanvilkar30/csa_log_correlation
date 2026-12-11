@@ -1,0 +1,6 @@
+ip_confidence,auth,web
+observed,938,13410
+inferred_firewall,42,0
+ambiguous,2,0
+missing,0,491
+inferred_session,0,189
